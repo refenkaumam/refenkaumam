@@ -1,16 +1,34 @@
-## Hi there 👋
+# Halo, Saya Refenka 👋
 
-<!--
-**refenkaumam/refenkaumam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=refenkaumam&color=blue&style=flat-square" alt="visitor count" />
+</p>
 
-Here are some ideas to get you started:
+- 💻 Mahasiswa Computer Science & Software Developer.
+- 🚀 Berfokus pada Backend Development, Mobile Apps, dan Automation.
+- ⚡ Suka mengeksplorasi teknologi baru dan membangun sistem yang efisien.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tech Stack & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,python,php,kotlin,laravel,git,docker,vscode&theme=dark" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=refenkaumam&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=refenkaumam&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=refenkaumam&theme=tokyonight&no-bg=true" alt="GitHub Trophies" />
+</p>
