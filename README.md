@@ -38,7 +38,7 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=refenkaumam&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=refenkaumam&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Stats" />
   <br/><br/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=refenkaumam&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top Languages" />
 </div>
@@ -48,7 +48,7 @@
 ## 🏆 Achievements & Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=refenkaumam&theme=gitdimmed&no-bg=true&margin-w=15&margin-h=15" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=refenkaumam&theme=gitdimmed&no-bg=true" alt="GitHub Trophies" />
 </div>
 
 ---
